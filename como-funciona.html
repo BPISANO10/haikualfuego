@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="es-AR" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cómo funciona · Haiku al Fuego</title>
+  <meta name="description" content="Así hacemos nuestras pizzas artesanales: masa madre, horno de piedra a 450°C, y congelado inmediato. Listas en 10 minutos en tu horno.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;0,900;1,400&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            primary: '#F5A623', secondary: '#E63311', neutral: '#1A1A1A',
+            surface: '#2A2A2A', cream: '#F5F0E8', muted: '#9B8B7A',
+          },
+          fontFamily: {
+            display: ['"Playfair Display"', 'serif'],
+            sans: ['"Inter"', 'sans-serif'],
+          },
+        },
+      },
+    }
+  </script>
+  <style>
+    html { scroll-behavior: smooth; }
+    body { font-family: 'Inter', sans-serif; }
+  </style>
+</head>
+<body class="bg-neutral text-cream">
+
+  <!-- Navbar -->
+  <nav id="navbar" class="fixed top-0 left-0 w-full z-50 bg-neutral/90 backdrop-blur-sm transition-all duration-300">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex items-center justify-between h-16">
+      <a href="index.html" class="flex items-center gap-2">
+        <img src="assets/logo.jpg" alt="Haiku al Fuego" class="h-10 w-10 rounded-full object-cover">
+        <span class="font-display text-xl font-bold text-primary hidden sm:inline">Haiku al Fuego</span>
+      </a>
+      <div class="hidden md:flex items-center gap-8">
+        <a href="como-funciona.html" class="text-primary text-sm font-medium">Cómo funciona</a>
+        <a href="pizzas.html" class="text-cream/80 hover:text-primary transition-colors text-sm font-medium">Pizzas</a>
+        <a href="eventos.html" class="text-cream/80 hover:text-primary transition-colors text-sm font-medium">Eventos</a>
+        <a href="contacto.html" class="text-cream/80 hover:text-primary transition-colors text-sm font-medium">Contacto</a>
+        <a href="https://wa.me/5491161560090?text=Hola%20Bernardo!%20Quisiera%20pedir%20pizzas%20Haiku" target="_blank" rel="noopener" class="bg-primary text-neutral font-semibold px-5 py-2 rounded-full text-sm hover:bg-primary/90 transition-colors">Pedir ahora 🛒</a>
+      </div>
+      <button id="menu-toggle" class="md:hidden text-cream focus:outline-none" aria-label="Abrir menú">
+        <svg class="w-7 h-7" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+          <path id="menu-icon" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/>
+        </svg>
+      </button>
+    </div>
+    <div id="mobile-menu" class="hidden md:hidden bg-neutral/95 backdrop-blur-sm border-t border-cream/10">
+      <div class="px-4 py-4 flex flex-col gap-4">
+        <a href="como-funciona.html" class="text-primary text-sm font-medium">Cómo funciona</a>
+        <a href="pizzas.html" class="text-cream/80 hover:text-primary transition-colors text-sm font-medium">Pizzas</a>
+        <a href="eventos.html" class="text-cream/80 hover:text-primary transition-colors text-sm font-medium">Eventos</a>
+        <a href="contacto.html" class="text-cream/80 hover:text-primary transition-colors text-sm font-medium">Contacto</a>
+        <a href="https://wa.me/5491161560090?text=Hola%20Bernardo!%20Quisiera%20pedir%20pizzas%20Haiku" target="_blank" rel="noopener" class="bg-primary text-neutral font-semibold px-5 py-2 rounded-full text-sm text-center hover:bg-primary/90 transition-colors">Pedir ahora 🛒</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Header -->
+  <section class="pt-28 pb-16 md:pt-36 md:pb-20 bg-surface">
+    <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+      <h1 class="font-display text-5xl md:text-6xl font-bold text-cream mb-6">Masa madre, horno de piedra, fuego real.</h1>
+      <p class="text-muted text-lg md:text-xl max-w-2xl mx-auto">No es una pizza industrial. Cada una se hace a mano con ingredientes reales y se precuece en horno de piedra a 450°C.</p>
+    </div>
+  </section>
+
+  <!-- Paso 1: La masa -->
+  <section class="bg-neutral py-20">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+        <div class="grid grid-cols-2 gap-4">
+          <img src="assets/images/bernardo-masa.jpg" alt="Bernardo estirando la masa" class="rounded-2xl w-full h-64 object-cover" loading="lazy">
+          <img src="assets/images/amasando-masa.jpg" alt="Manos amasando" class="rounded-2xl w-full h-64 object-cover" loading="lazy">
+          <img src="assets/images/formando-borde.jpg" alt="Formando el borde de la pizza" class="rounded-2xl w-full h-64 object-cover col-span-2" loading="lazy">
+        </div>
+        <div>
+          <span class="text-primary font-display text-6xl font-bold">01</span>
+          <h2 class="font-display text-3xl md:text-4xl font-bold text-cream mt-2 mb-4">La masa</h2>
+          <p class="text-cream/80 text-base leading-relaxed mb-4">Arrancamos con masa madre y harina de calidad. Cada bollo fermenta 48 horas antes de llegar a la mesa de trabajo.</p>
+          <p class="text-cream/80 text-base leading-relaxed">Se estira a mano, se forma el borde uno por uno. Sin máquinas, sin apuro. Acá no hay atajos.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Paso 2: Armado -->
+  <section class="bg-surface py-20">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+        <div class="order-2 lg:order-1">
+          <span class="text-primary font-display text-6xl font-bold">02</span>
+          <h2 class="font-display text-3xl md:text-4xl font-bold text-cream mt-2 mb-4">El armado</h2>
+          <p class="text-cream/80 text-base leading-relaxed mb-4">Salsa de tomate casera, mozzarella cortada a mano, ingredientes frescos. Cada pizza se arma con los mismos ingredientes que usarías en tu casa, pero con la técnica de alguien que hace esto todos los días.</p>
+          <p class="text-cream/80 text-base leading-relaxed">6 gustos distintos, cada uno pensado para que funcione perfecto después del congelado.</p>
+        </div>
+        <div class="order-1 lg:order-2 grid grid-cols-2 gap-4">
+          <img src="assets/images/armando-pizza.jpg" alt="Armando pizza con tomates y mozzarella" class="rounded-2xl w-full h-64 object-cover" loading="lazy">
+          <img src="assets/images/amasando-queso.jpg" alt="Poniendo queso sobre la masa" class="rounded-2xl w-full h-64 object-cover" loading="lazy">
+          <img src="assets/images/armando-pizza2.jpg" alt="Armando pizza con mozzarella" class="rounded-2xl w-full h-64 object-cover col-span-2" loading="lazy">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Paso 3: Horno -->
+  <section class="bg-neutral py-20">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+        <div class="grid grid-cols-2 gap-4">
+          <img src="assets/images/horno-fuego1.jpg" alt="Pizza en horno eco.forno con fuego" class="rounded-2xl w-full h-64 object-cover" loading="lazy">
+          <img src="assets/images/horno-fuego2.jpg" alt="Horno con llamas" class="rounded-2xl w-full h-64 object-cover" loading="lazy">
+          <img src="assets/images/horno-fuego4.jpg" alt="Pizza saliendo del horno" class="rounded-2xl w-full h-64 object-cover" loading="lazy">
+          <img src="assets/images/horno-fuego3.jpg" alt="Fuego en el horno de piedra" class="rounded-2xl w-full h-64 object-cover" loading="lazy">
+        </div>
+        <div>
+          <span class="text-primary font-display text-6xl font-bold">03</span>
+          <h2 class="font-display text-3xl md:text-4xl font-bold text-cream mt-2 mb-4">El fuego</h2>
+          <p class="text-cream/80 text-base leading-relaxed mb-4">Cada pizza entra al horno de piedra a 450°C. El fuego directo le da esa textura que no se consigue de otra forma: crocante por fuera, elástica por dentro.</p>
+          <p class="text-cream/80 text-base leading-relaxed">Se precuece lo justo para que cuando la calientes en tu casa, quede como recién salida del horno.</p>
+          <div class="mt-6">
+            <span class="inline-block bg-secondary text-cream font-semibold text-sm px-6 py-3 rounded-full">450°C · Horno de piedra · Fuego directo</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Paso 4: En tu casa -->
+  <section class="bg-surface py-20">
+    <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+      <span class="text-primary font-display text-6xl font-bold">04</span>
+      <h2 class="font-display text-3xl md:text-4xl font-bold text-cream mt-2 mb-4">En tu casa</h2>
+      <p class="text-cream/80 text-lg leading-relaxed max-w-2xl mx-auto mb-6">La sacás del freezer, la metés al horno 10-15 minutos a 200°C, y listo. Pizza de horno de piedra en tu mesa sin complicarte.</p>
+      <img src="assets/images/bases-salsa.jpg" alt="Bases de pizza con salsa listas para congelar" class="rounded-2xl w-full max-w-3xl mx-auto h-64 md:h-80 object-cover mt-8" loading="lazy">
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="bg-neutral py-16">
+    <div class="max-w-3xl mx-auto px-4 text-center">
+      <h2 class="font-display text-3xl md:text-4xl font-bold text-cream mb-6">¿Listo para probarlas?</h2>
+      <div class="flex flex-col sm:flex-row items-center justify-center gap-4">
+        <a href="https://wa.me/5491161560090?text=Hola%20Bernardo!%20Quisiera%20pedir%20pizzas%20Haiku" target="_blank" rel="noopener" class="bg-primary text-neutral font-bold px-8 py-3.5 rounded-full text-lg hover:bg-primary/90 transition-colors">Pedir por WhatsApp</a>
+        <a href="pizzas.html" class="border-2 border-cream text-cream font-medium px-8 py-3.5 rounded-full text-lg hover:bg-cream/10 transition-colors">Ver las pizzas</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-[#111111] py-12">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex flex-col md:flex-row items-center justify-between gap-8">
+        <div class="flex items-center gap-3">
+          <img src="assets/logo.jpg" alt="Haiku al Fuego" class="h-12 w-12 rounded-full object-cover">
+          <div>
+            <span class="font-display text-2xl font-bold text-primary">Haiku al Fuego</span>
+            <p class="text-muted text-sm">Pizzas artesanales · CABA y Zona Norte</p>
+          </div>
+        </div>
+        <div class="flex flex-wrap items-center justify-center gap-6">
+          <a href="como-funciona.html" class="text-cream/60 hover:text-primary transition-colors text-sm">Cómo funciona</a>
+          <a href="pizzas.html" class="text-cream/60 hover:text-primary transition-colors text-sm">Pizzas</a>
+          <a href="eventos.html" class="text-cream/60 hover:text-primary transition-colors text-sm">Eventos</a>
+          <a href="contacto.html" class="text-cream/60 hover:text-primary transition-colors text-sm">Contacto</a>
+          <a href="https://www.instagram.com/haikualfuego" target="_blank" rel="noopener" class="text-cream/60 hover:text-primary transition-colors text-sm flex items-center gap-1.5">
+            <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/></svg>
+            @haikualfuego
+          </a>
+        </div>
+      </div>
+      <div class="border-t border-cream/10 mt-8 pt-8 text-center">
+        <p class="text-muted text-sm">© 2026 Haiku al Fuego · Pizzas artesanales · CABA y Zona Norte</p>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    const navbar = document.getElementById('navbar');
+    window.addEventListener('scroll', () => {
+      navbar.classList.toggle('bg-neutral/98', window.scrollY > 50);
+      navbar.classList.toggle('bg-neutral/90', window.scrollY <= 50);
+    });
+    const menuToggle = document.getElementById('menu-toggle');
+    const mobileMenu = document.getElementById('mobile-menu');
+    const menuIcon = document.getElementById('menu-icon');
+    menuToggle.addEventListener('click', () => {
+      mobileMenu.classList.toggle('hidden');
+      const isOpen = !mobileMenu.classList.contains('hidden');
+      menuIcon.setAttribute('d', isOpen ? 'M6 18L18 6M6 6l12 12' : 'M4 6h16M4 12h16M4 18h16');
+    });
+    mobileMenu.querySelectorAll('a').forEach(link => link.addEventListener('click', () => mobileMenu.classList.add('hidden')));
+  </script>
+</body>
+</html>

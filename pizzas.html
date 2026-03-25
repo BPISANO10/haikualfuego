@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="es-AR" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nuestras Pizzas · Haiku al Fuego</title>
+  <meta name="description" content="6 gustos de pizzas artesanales precocidas a 450°C: Mozzarella, Jamón y Queso, Cebolla Caramelizada, Margherita, Upcountry, Jamón y Morrón. Envíos a CABA y Zona Norte.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;0,900;1,400&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            primary: '#F5A623', secondary: '#E63311', neutral: '#1A1A1A',
+            surface: '#2A2A2A', cream: '#F5F0E8', muted: '#9B8B7A',
+          },
+          fontFamily: {
+            display: ['"Playfair Display"', 'serif'],
+            sans: ['"Inter"', 'sans-serif'],
+          },
+        },
+      },
+    }
+  </script>
+  <style>
+    html { scroll-behavior: smooth; }
+    body { font-family: 'Inter', sans-serif; }
+  </style>
+</head>
+<body class="bg-neutral text-cream">
+
+  <!-- Navbar -->
+  <nav id="navbar" class="fixed top-0 left-0 w-full z-50 bg-neutral/90 backdrop-blur-sm transition-all duration-300">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex items-center justify-between h-16">
+      <a href="index.html" class="flex items-center gap-2">
+        <img src="assets/logo.jpg" alt="Haiku al Fuego" class="h-10 w-10 rounded-full object-cover">
+        <span class="font-display text-xl font-bold text-primary hidden sm:inline">Haiku al Fuego</span>
+      </a>
+      <div class="hidden md:flex items-center gap-8">
+        <a href="como-funciona.html" class="text-cream/80 hover:text-primary transition-colors text-sm font-medium">Cómo funciona</a>
+        <a href="pizzas.html" class="text-primary text-sm font-medium">Pizzas</a>
+        <a href="eventos.html" class="text-cream/80 hover:text-primary transition-colors text-sm font-medium">Eventos</a>
+        <a href="contacto.html" class="text-cream/80 hover:text-primary transition-colors text-sm font-medium">Contacto</a>
+        <a href="https://wa.me/5491161560090?text=Hola%20Bernardo!%20Quisiera%20pedir%20pizzas%20Haiku" target="_blank" rel="noopener" class="bg-primary text-neutral font-semibold px-5 py-2 rounded-full text-sm hover:bg-primary/90 transition-colors">Pedir ahora 🛒</a>
+      </div>
+      <button id="menu-toggle" class="md:hidden text-cream focus:outline-none" aria-label="Abrir menú">
+        <svg class="w-7 h-7" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+          <path id="menu-icon" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/>
+        </svg>
+      </button>
+    </div>
+    <div id="mobile-menu" class="hidden md:hidden bg-neutral/95 backdrop-blur-sm border-t border-cream/10">
+      <div class="px-4 py-4 flex flex-col gap-4">
+        <a href="como-funciona.html" class="text-cream/80 hover:text-primary transition-colors text-sm font-medium">Cómo funciona</a>
+        <a href="pizzas.html" class="text-primary text-sm font-medium">Pizzas</a>
+        <a href="eventos.html" class="text-cream/80 hover:text-primary transition-colors text-sm font-medium">Eventos</a>
+        <a href="contacto.html" class="text-cream/80 hover:text-primary transition-colors text-sm font-medium">Contacto</a>
+        <a href="https://wa.me/5491161560090?text=Hola%20Bernardo!%20Quisiera%20pedir%20pizzas%20Haiku" target="_blank" rel="noopener" class="bg-primary text-neutral font-semibold px-5 py-2 rounded-full text-sm text-center hover:bg-primary/90 transition-colors">Pedir ahora 🛒</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Header -->
+  <section class="pt-28 pb-16 md:pt-36 md:pb-20 bg-surface">
+    <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+      <h1 class="font-display text-5xl md:text-6xl font-bold text-cream mb-6">Nuestras pizzas</h1>
+      <p class="text-muted text-lg md:text-xl max-w-2xl mx-auto">6 gustos para elegir. Todas amasadas a mano, precocidas a 450°C en horno de piedra y listas para tu freezer.</p>
+    </div>
+  </section>
+
+  <!-- Galería horno -->
+  <section class="bg-neutral py-8">
+    <div class="max-w-6xl mx-auto px-4 flex gap-4 overflow-x-auto pb-4 scrollbar-hide">
+      <img src="assets/images/horno-fuego1.jpg" alt="Pizza en horno de piedra" class="rounded-xl h-40 md:h-52 w-auto object-cover flex-shrink-0" loading="lazy">
+      <img src="assets/images/bernardo-preparando.jpg" alt="Bernardo preparando pizzas" class="rounded-xl h-40 md:h-52 w-auto object-cover flex-shrink-0" loading="lazy">
+      <img src="assets/images/horno-fuego2.jpg" alt="Fuego en el horno" class="rounded-xl h-40 md:h-52 w-auto object-cover flex-shrink-0" loading="lazy">
+      <img src="assets/images/bernardo-cocina.jpg" alt="Bernardo en la cocina" class="rounded-xl h-40 md:h-52 w-auto object-cover flex-shrink-0" loading="lazy">
+      <img src="assets/images/horno-fuego3.jpg" alt="Horno con fuego directo" class="rounded-xl h-40 md:h-52 w-auto object-cover flex-shrink-0" loading="lazy">
+    </div>
+  </section>
+
+  <!-- Catálogo -->
+  <section class="bg-neutral py-16 md:py-24">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+
+        <!-- Mozzarella -->
+        <div class="group bg-surface rounded-2xl overflow-hidden border border-transparent hover:border-primary/40 transition-all duration-300 flex flex-col sm:flex-row">
+          <div class="sm:w-48 h-48 sm:h-auto flex-shrink-0">
+            <img src="assets/images/pizza-mozzarella.jpg" alt="Pizza Mozzarella" class="w-full h-full object-cover" loading="lazy">
+          </div>
+          <div class="p-6 flex flex-col justify-center">
+            <h2 class="font-display text-2xl italic text-primary mb-2">Mozzarella</h2>
+            <p class="text-cream/80 text-base mb-3">La clásica que nunca falla. Simple, directa, perfecta.</p>
+            <p class="text-muted text-sm">Salsa de tomate · Mozzarella · Orégano</p>
+          </div>
+        </div>
+
+        <!-- Jamón y Queso -->
+        <div class="group bg-surface rounded-2xl overflow-hidden border border-transparent hover:border-primary/40 transition-all duration-300 flex flex-col sm:flex-row">
+          <div class="sm:w-48 h-48 sm:h-auto flex-shrink-0">
+            <img src="assets/images/pizza-jamon-morron2.jpg" alt="Pizza Jamón y Queso" class="w-full h-full object-cover" loading="lazy">
+          </div>
+          <div class="p-6 flex flex-col justify-center">
+            <h2 class="font-display text-2xl italic text-primary mb-2">Jamón y Queso</h2>
+            <p class="text-cream/80 text-base mb-3">El gusto que gusta siempre. Jamón natural y mozzarella fundida.</p>
+            <p class="text-muted text-sm">Salsa de tomate · Mozzarella · Jamón</p>
+          </div>
+        </div>
+
+        <!-- Cebolla Caramelizada -->
+        <div class="group bg-surface rounded-2xl overflow-hidden border border-transparent hover:border-primary/40 transition-all duration-300 flex flex-col sm:flex-row">
+          <div class="sm:w-48 h-48 sm:h-auto flex-shrink-0">
+            <img src="assets/images/pizza-cebolla.jpg" alt="Pizza Cebolla Caramelizada" class="w-full h-full object-cover" loading="lazy">
+          </div>
+          <div class="p-6 flex flex-col justify-center">
+            <h2 class="font-display text-2xl italic text-primary mb-2">Cebolla Caramelizada</h2>
+            <p class="text-cream/80 text-base mb-3">Dulce, suave, adictiva. La que siempre sorprende.</p>
+            <p class="text-muted text-sm">Mozzarella · Cebolla blanca caramelizada</p>
+          </div>
+        </div>
+
+        <!-- Margherita -->
+        <div class="group bg-surface rounded-2xl overflow-hidden border border-transparent hover:border-primary/40 transition-all duration-300 flex flex-col sm:flex-row">
+          <div class="sm:w-48 h-48 sm:h-auto flex-shrink-0">
+            <img src="assets/images/pizza-margherita.jpg" alt="Pizza Margherita" class="w-full h-full object-cover" loading="lazy">
+          </div>
+          <div class="p-6 flex flex-col justify-center">
+            <h2 class="font-display text-2xl italic text-primary mb-2">Margherita</h2>
+            <p class="text-cream/80 text-base mb-3">La napolitana de siempre. Tomates confitados y albahaca fresca.</p>
+            <p class="text-muted text-sm">Salsa de tomate · Mozzarella · Tomates confitados · Albahaca</p>
+          </div>
+        </div>
+
+        <!-- Upcountry -->
+        <div class="group bg-surface rounded-2xl overflow-hidden border border-transparent hover:border-primary/40 transition-all duration-300 flex flex-col sm:flex-row">
+          <div class="sm:w-48 h-48 sm:h-auto flex-shrink-0">
+            <img src="assets/images/pizza-upcountry.jpg" alt="Pizza Upcountry" class="w-full h-full object-cover" loading="lazy">
+          </div>
+          <div class="p-6 flex flex-col justify-center">
+            <h2 class="font-display text-2xl italic text-primary mb-2">Upcountry</h2>
+            <p class="text-cream/80 text-base mb-3">La más completa. Para los que quieren todo en una pizza.</p>
+            <p class="text-muted text-sm">Salsa de tomate · Mozzarella · Champignones · Espinaca · Tomates confitados · Cebolla</p>
+          </div>
+        </div>
+
+        <!-- Jamón y Morrón -->
+        <div class="group bg-surface rounded-2xl overflow-hidden border border-transparent hover:border-primary/40 transition-all duration-300 flex flex-col sm:flex-row">
+          <div class="sm:w-48 h-48 sm:h-auto flex-shrink-0">
+            <img src="assets/images/pizza-jamon-morron.jpg" alt="Pizza Jamón y Morrón" class="w-full h-full object-cover" loading="lazy">
+          </div>
+          <div class="p-6 flex flex-col justify-center">
+            <h2 class="font-display text-2xl italic text-primary mb-2">Jamón y Morrón</h2>
+            <p class="text-cream/80 text-base mb-3">Clásica argentina con el toque justo de morrón asado.</p>
+            <p class="text-muted text-sm">Salsa de tomate · Mozzarella · Jamón · Morrón</p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Galería pizzas terminadas -->
+  <section class="bg-surface py-16">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+      <h2 class="font-display text-3xl font-bold text-cream text-center mb-10">Recién salidas del horno</h2>
+      <div class="grid grid-cols-2 md:grid-cols-4 gap-4">
+        <img src="assets/images/pizza-cebolla-pasto.jpg" alt="Pizza cebolla caramelizada en tabla" class="rounded-xl w-full aspect-square object-cover" loading="lazy">
+        <img src="assets/images/pizza-jamon-morron-pasto.jpg" alt="Pizza jamón y morrón en tabla" class="rounded-xl w-full aspect-square object-cover" loading="lazy">
+        <img src="assets/images/pizza-mozzarella2.jpg" alt="Pizza mozzarella recién hecha" class="rounded-xl w-full aspect-square object-cover" loading="lazy">
+        <img src="assets/images/pizza-cebolla2.jpg" alt="Pizza cebolla caramelizada" class="rounded-xl w-full aspect-square object-cover" loading="lazy">
+      </div>
+    </div>
+  </section>
+
+  <!-- Zona de envíos + CTA -->
+  <section class="bg-neutral py-16">
+    <div class="max-w-4xl mx-auto px-4 text-center">
+      <h2 class="font-display text-3xl md:text-4xl font-bold text-cream mb-6">Enviamos a CABA, Zona Norte y Bella Vista</h2>
+      <p class="text-muted text-base mb-8">Elegí tus gustos y te las llevamos congeladas a tu puerta.</p>
+      <a href="https://wa.me/5491161560090?text=Hola%20Bernardo!%20Quisiera%20pedir%20un%20pack%20de%20pizzas%20Haiku" target="_blank" rel="noopener" class="bg-primary text-neutral font-bold px-8 py-3.5 rounded-full text-lg hover:bg-primary/90 transition-colors inline-block">Pedí tu pack por WhatsApp</a>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-[#111111] py-12">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex flex-col md:flex-row items-center justify-between gap-8">
+        <div class="flex items-center gap-3">
+          <img src="assets/logo.jpg" alt="Haiku al Fuego" class="h-12 w-12 rounded-full object-cover">
+          <div>
+            <span class="font-display text-2xl font-bold text-primary">Haiku al Fuego</span>
+            <p class="text-muted text-sm">Pizzas artesanales · CABA y Zona Norte</p>
+          </div>
+        </div>
+        <div class="flex flex-wrap items-center justify-center gap-6">
+          <a href="como-funciona.html" class="text-cream/60 hover:text-primary transition-colors text-sm">Cómo funciona</a>
+          <a href="pizzas.html" class="text-cream/60 hover:text-primary transition-colors text-sm">Pizzas</a>
+          <a href="eventos.html" class="text-cream/60 hover:text-primary transition-colors text-sm">Eventos</a>
+          <a href="contacto.html" class="text-cream/60 hover:text-primary transition-colors text-sm">Contacto</a>
+          <a href="https://www.instagram.com/haikualfuego" target="_blank" rel="noopener" class="text-cream/60 hover:text-primary transition-colors text-sm flex items-center gap-1.5">
+            <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/></svg>
+            @haikualfuego
+          </a>
+        </div>
+      </div>
+      <div class="border-t border-cream/10 mt-8 pt-8 text-center">
+        <p class="text-muted text-sm">© 2026 Haiku al Fuego · Pizzas artesanales · CABA y Zona Norte</p>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    const navbar = document.getElementById('navbar');
+    window.addEventListener('scroll', () => {
+      navbar.classList.toggle('bg-neutral/98', window.scrollY > 50);
+      navbar.classList.toggle('bg-neutral/90', window.scrollY <= 50);
+    });
+    const menuToggle = document.getElementById('menu-toggle');
+    const mobileMenu = document.getElementById('mobile-menu');
+    const menuIcon = document.getElementById('menu-icon');
+    menuToggle.addEventListener('click', () => {
+      mobileMenu.classList.toggle('hidden');
+      const isOpen = !mobileMenu.classList.contains('hidden');
+      menuIcon.setAttribute('d', isOpen ? 'M6 18L18 6M6 6l12 12' : 'M4 6h16M4 12h16M4 18h16');
+    });
+    mobileMenu.querySelectorAll('a').forEach(link => link.addEventListener('click', () => mobileMenu.classList.add('hidden')));
+  </script>
+</body>
+</html>
